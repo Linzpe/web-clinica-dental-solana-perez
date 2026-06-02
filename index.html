@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dra. Carmen Solana | Clínica Dental Rafael Solana Pérez · Granada</title>
+    <meta name="description" content="Clínica Dental Rafael Solana Pérez en el Zaidín, Granada. Odontología moderna y cercana con la Dra. Carmen Solana: estética dental, ortodoncia invisible, implantes y más.">
+    <meta property="og:title" content="Dra. Carmen Solana | Clínica Dental Solana Pérez">
+    <meta property="og:description" content="Odontología moderna y personalizada en Granada. Diseño de sonrisa, ortodoncia invisible e implantes con un trato cercano.">
+    <meta property="og:image" content="carmen-solana.png">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        /* ============================================================
+           TEMA MODIFICABLE  —  CAMBIA SOLO ESTO PARA OTRO CLIENTE
+           (perfil: DENTAL PREMIUM/EDITORIAL -> hueso + arcilla + serif)
+           ============================================================ */
+        :root {
+            --brand:      #B07A5E;   /* Terracota / arcilla (acento principal) */
+            --brand-dark: #8E5E45;   /* Arcilla oscuro (hover) */
+            --accent:     #2E4A45;   /* Verde petróleo (acento secundario) */
+            --bg:         #F5F0EA;   /* Hueso cálido (fondo) */
+            --surface:    #FFFFFF;   /* Superficie de tarjetas */
+            --surface-2:  #ECE3D8;   /* Arena (superficie alternativa) */
+            --text:       #221F1C;   /* Tinta espresso (texto) */
+            --muted:      #7C7268;   /* Topo suave (texto secundario) */
+            --font-head:  'Fraunces', serif;   /* titulares (serif editorial) */
+            --font-body:  'Inter', sans-serif; /* cuerpo */
+        }
+        /* ============================================================ */
+
+        body { background-color: var(--bg); color: var(--text); font-family: var(--font-body); font-weight: 300; }
+        h1,h2,h3,.font-head { font-family: var(--font-head); }
+        html { scroll-behavior: smooth; }
+        .kicker { letter-spacing: 0.32em; text-transform: uppercase; font-size: 0.7rem; font-weight: 500; }
+        .rule { width: 48px; height: 1px; background: var(--brand); }
+        .arch { border-top-left-radius: 999px; border-top-right-radius: 999px; }
+        .lift { transition: transform .4s ease, border-color .4s ease; }
+        .lift:hover { transform: translateY(-5px); border-color: var(--brand); }
+        .img-zoom { transition: transform 1s ease; }
+        .group:hover .img-zoom { transform: scale(1.05); }
+    </style>
+</head>
+
+<body class="flex flex-col min-h-screen antialiased">
+
+<!-- NAV -->
+<header id="nav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300" style="background: transparent;">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex items-center justify-between h-20">
+            <a href="#inicio" class="font-head text-xl tracking-wide" style="color: var(--text);">
+                Dra. Carmen Solana
+            </a>
+            <nav class="hidden md:flex items-center gap-10 text-sm" style="color: var(--text);" aria-label="Navegación principal">
+                <a href="#tratamientos" class="hover:text-[var(--brand)] transition-colors">Tratamientos</a>
+                <a href="#doctora" class="hover:text-[var(--brand)] transition-colors">La doctora</a>
+                <a href="#clinica" class="hover:text-[var(--brand)] transition-colors">La clínica</a>
+                <a href="#contacto" class="hover:text-[var(--brand)] transition-colors">Contacto</a>
+            </nav>
+            <a href="tel:+34958126361" class="hidden md:inline-block px-6 py-2.5 text-xs kicker text-white transition-colors" style="background: var(--text);">Pedir cita</a>
+            <button id="mobile-menu-btn" class="md:hidden p-2" aria-label="Abrir menú" style="color: var(--text);">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4" d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+        </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t" style="background: var(--bg); border-color: rgba(176,122,94,.25);">
+        <div class="px-6 py-4 flex flex-col gap-3 text-sm" style="color: var(--text);">
+            <a href="#tratamientos" class="py-1.5">Tratamientos</a>
+            <a href="#doctora" class="py-1.5">La doctora</a>
+            <a href="#clinica" class="py-1.5">La clínica</a>
+            <a href="#contacto" class="py-1.5">Contacto</a>
+            <a href="tel:+34958126361" class="mt-2 inline-block text-center px-6 py-2.5 text-xs kicker text-white" style="background: var(--text);">Pedir cita</a>
+        </div>
+    </div>
+</header>
+
+<!-- HERO (editorial: titular serif izquierda / retrato con bloque de color derecha) -->
+<section id="inicio" class="pt-32 pb-16 lg:pt-40 lg:pb-24">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+        <div class="order-2 lg:order-1">
+            <p class="kicker" style="color: var(--brand);">Clínica Dental · Granada</p>
+            <h1 class="mt-6 font-head font-semibold leading-[1.02] text-5xl sm:text-6xl lg:text-7xl">
+                La sonrisa<br>que siempre<br>has <span class="italic" style="color: var(--brand);">querido</span>
+            </h1>
+            <p class="mt-7 text-lg leading-relaxed max-w-md" style="color: var(--muted);">
+                Odontología moderna, estética y cercana. Diseñamos tratamientos a tu medida para que cuides tu boca y luzcas una sonrisa natural y sana.
+            </p>
+            <div class="mt-9 flex flex-wrap gap-4">
+                <a href="tel:+34958126361" class="px-8 py-3.5 text-xs kicker text-white transition-colors" style="background: var(--text);">Pedir cita</a>
+                <a href="#tratamientos" class="px-8 py-3.5 text-xs kicker border transition-colors" style="border-color: var(--text); color: var(--text);">Ver tratamientos</a>
+            </div>
+        </div>
+        <div class="order-1 lg:order-2 relative flex justify-center lg:justify-end">
+            <div class="absolute -top-4 right-4 lg:right-10 h-[88%] w-[78%] arch -z-0" style="background: var(--surface-2);"></div>
+            <div class="absolute bottom-6 left-2 lg:left-6 h-24 w-24 rounded-full -z-0" style="background: var(--brand); opacity:.18;"></div>
+            <img src="carmen-solana.png" alt="Dra. Carmen Solana, odontóloga" class="relative w-[88%] max-w-md object-contain">
+        </div>
+    </div>
+    <!-- tira de marca -->
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 mt-10 lg:mt-4">
+        <div class="flex flex-wrap items-center gap-x-10 gap-y-3 text-sm" style="color: var(--muted);">
+            <span class="flex items-center gap-2"><span class="rule"></span> Trato cercano</span>
+            <span class="flex items-center gap-2"><span class="rule"></span> Tecnología actual</span>
+            <span class="flex items-center gap-2"><span class="rule"></span> Estética natural</span>
+            <span class="flex items-center gap-2"><span class="rule"></span> En el Zaidín, Granada</span>
+        </div>
+    </div>
+</section>
+
+<!-- TRATAMIENTOS -->
+<section id="tratamientos" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
+            <div class="max-w-xl">
+                <p class="kicker" style="color: var(--brand);">Tratamientos</p>
+                <h2 class="mt-4 font-head font-semibold text-4xl sm:text-5xl leading-tight">Cuidamos cada detalle de tu boca</h2>
+            </div>
+            <p class="max-w-sm text-base" style="color: var(--muted);">De la revisión a la estética dental más avanzada, todo en un mismo sitio y con un plan pensado para ti.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-px mt-14" style="background: rgba(124,114,104,.18);">
+            <article class="bg-[var(--bg)] p-8 lift border border-transparent">
+                <span class="font-head text-2xl" style="color: var(--brand);">01</span>
+                <h3 class="font-head text-2xl mt-3">Diseño de sonrisa</h3>
+                <p class="mt-3 text-sm leading-relaxed" style="color: var(--muted);">Carillas, blanqueamiento y estética dental para una sonrisa armónica y natural.</p>
+            </article>
+            <article class="bg-[var(--bg)] p-8 lift border border-transparent">
+                <span class="font-head text-2xl" style="color: var(--brand);">02</span>
+                <h3 class="font-head text-2xl mt-3">Ortodoncia invisible</h3>
+                <p class="mt-3 text-sm leading-relaxed" style="color: var(--muted);">Alineadores transparentes y brackets para corregir tus dientes con discreción.</p>
+            </article>
+            <article class="bg-[var(--bg)] p-8 lift border border-transparent">
+                <span class="font-head text-2xl" style="color: var(--brand);">03</span>
+                <h3 class="font-head text-2xl mt-3">Implantes</h3>
+                <p class="mt-3 text-sm leading-relaxed" style="color: var(--muted);">Recupera los dientes perdidos con implantes que se ven y funcionan como naturales.</p>
+            </article>
+            <article class="bg-[var(--bg)] p-8 lift border border-transparent">
+                <span class="font-head text-2xl" style="color: var(--brand);">04</span>
+                <h3 class="font-head text-2xl mt-3">Odontología general</h3>
+                <p class="mt-3 text-sm leading-relaxed" style="color: var(--muted);">Revisiones, limpiezas y empastes para mantener tu salud bucal al día.</p>
+            </article>
+            <article class="bg-[var(--bg)] p-8 lift border border-transparent">
+                <span class="font-head text-2xl" style="color: var(--brand);">05</span>
+                <h3 class="font-head text-2xl mt-3">Endodoncia</h3>
+                <p class="mt-3 text-sm leading-relaxed" style="color: var(--muted);">Tratamientos de conducto para salvar tus dientes y eliminar el dolor.</p>
+            </article>
+            <article class="bg-[var(--bg)] p-8 lift border border-transparent">
+                <span class="font-head text-2xl" style="color: var(--brand);">06</span>
+                <h3 class="font-head text-2xl mt-3">Odontopediatría</h3>
+                <p class="mt-3 text-sm leading-relaxed" style="color: var(--muted);">Cuidado dental infantil con paciencia para que los peques vengan sin miedo.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- LA DOCTORA -->
+<section id="doctora" class="py-20 sm:py-28" style="background: var(--surface-2);">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-14 items-center">
+        <div class="relative">
+            <img src="operando.png" alt="Dra. Carmen Solana realizando un tratamiento" class="arch w-full max-w-sm mx-auto object-cover h-[520px] shadow-xl">
+        </div>
+        <div>
+            <p class="kicker" style="color: var(--brand);">La doctora</p>
+            <h2 class="mt-4 font-head font-semibold text-4xl sm:text-5xl leading-tight">Dra. Carmen Solana</h2>
+            <div class="rule mt-6"></div>
+            <p class="mt-7 text-base leading-relaxed" style="color: var(--muted);">
+                Apasionada de la odontología y del detalle, la Dra. Carmen Solana apuesta por una atención cercana y personalizada. Cada paciente es único, y por eso cada tratamiento se diseña a su medida, con precisión y mucho cuidado.
+            </p>
+            <p class="mt-5 text-base leading-relaxed" style="color: var(--muted);">
+                En la Clínica Dental Rafael Solana Pérez encontrarás tecnología actual, materiales de calidad y, sobre todo, un trato humano que te hará sentir en buenas manos desde el primer momento.
+            </p>
+            <div class="mt-9 grid grid-cols-3 gap-6">
+                <div>
+                    <p class="font-head text-3xl" style="color: var(--brand);">Cercanía</p>
+                    <p class="text-xs kicker mt-2" style="color: var(--muted);">Trato humano</p>
+                </div>
+                <div>
+                    <p class="font-head text-3xl" style="color: var(--brand);">Precisión</p>
+                    <p class="text-xs kicker mt-2" style="color: var(--muted);">Hasta el detalle</p>
+                </div>
+                <div>
+                    <p class="font-head text-3xl" style="color: var(--brand);">Estética</p>
+                    <p class="text-xs kicker mt-2" style="color: var(--muted);">Natural</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- LA CLINICA -->
+<section id="clinica" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-14 items-center">
+        <div class="order-2 lg:order-1">
+            <p class="kicker" style="color: var(--brand);">La clínica</p>
+            <h2 class="mt-4 font-head font-semibold text-4xl sm:text-5xl leading-tight">Un espacio moderno donde sentirte a gusto</h2>
+            <div class="rule mt-6"></div>
+            <p class="mt-7 text-base leading-relaxed" style="color: var(--muted);">
+                Instalaciones cuidadas, limpias y equipadas con la última tecnología, pensadas para que tu visita sea cómoda y relajada. Aquí tu tranquilidad importa tanto como tu sonrisa.
+            </p>
+            <ul class="mt-7 space-y-3 text-[15px]">
+                <li class="flex items-center gap-3"><span class="rule"></span> Equipamiento moderno y esterilización rigurosa</li>
+                <li class="flex items-center gap-3"><span class="rule"></span> Diagnóstico claro y presupuesto sin sorpresas</li>
+                <li class="flex items-center gap-3"><span class="rule"></span> En pleno Zaidín, fácil de llegar</li>
+            </ul>
+        </div>
+        <div class="order-1 lg:order-2 group overflow-hidden rounded-sm shadow-xl">
+            <img src="interior.png" alt="Interior de la Clínica Dental Solana Pérez" class="img-zoom w-full h-[460px] object-cover">
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="py-20 sm:py-28" style="background: var(--surface-2);">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-14">
+        <div>
+            <p class="kicker" style="color: var(--brand);">Contacto y citas</p>
+            <h2 class="mt-4 font-head font-semibold text-4xl sm:text-5xl leading-tight">Reserva tu visita</h2>
+            <div class="rule mt-6"></div>
+            <p class="mt-7 text-base leading-relaxed" style="color: var(--muted);">Llámanos y te damos cita cuando mejor te venga. Estamos encantados de conocerte.</p>
+
+            <div class="mt-9 space-y-6">
+                <div class="flex items-start gap-4">
+                    <span class="mt-1 text-lg" style="color: var(--brand);">&#9742;</span>
+                    <div>
+                        <p class="text-xs kicker" style="color: var(--muted);">Teléfono / Citas</p>
+                        <a href="tel:+34958126361" class="text-lg font-medium hover:underline">958 12 63 61</a>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <span class="mt-1 text-lg" style="color: var(--brand);">&#9737;</span>
+                    <div>
+                        <p class="text-xs kicker" style="color: var(--muted);">Dirección</p>
+                        <p class="text-lg font-medium">C. Bolonia, 3 · 1.º C</p>
+                        <p class="text-sm" style="color: var(--muted);">Zaidín, 18007 Granada</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <span class="mt-1 text-lg" style="color: var(--brand);">&#9788;</span>
+                    <div>
+                        <p class="text-xs kicker" style="color: var(--muted);">Horario</p>
+                        <p class="text-lg font-medium">Pendiente de confirmar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="rounded-sm overflow-hidden shadow-xl min-h-[380px]">
+            <iframe
+                title="Ubicación de la Clínica Dental Solana Pérez"
+                src="https://www.google.com/maps?q=Calle+Bolonia+3,+18007+Granada&output=embed"
+                class="w-full h-full min-h-[380px] border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="mt-auto py-12" style="background: var(--text); color: #ECE3D8;">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div>
+            <p class="font-head text-2xl">Dra. Carmen Solana</p>
+            <p class="text-sm mt-1 opacity-70">Clínica Dental Rafael Solana Pérez · Granada</p>
+        </div>
+        <div class="flex items-center gap-8 text-sm opacity-80">
+            <a href="#tratamientos" class="hover:opacity-100">Tratamientos</a>
+            <a href="#doctora" class="hover:opacity-100">La doctora</a>
+            <a href="#contacto" class="hover:opacity-100">Contacto</a>
+        </div>
+        <p class="text-xs opacity-50">© <span id="year"></span> Clínica Dental Solana Pérez</p>
+    </div>
+</footer>
+
+<script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.add('hidden')));
+
+    const nav = document.getElementById('nav');
+    function onScroll() {
+        if (window.scrollY > 30) {
+            nav.style.background = 'var(--bg)';
+            nav.style.boxShadow = '0 8px 24px -18px rgba(34,31,28,.4)';
+        } else {
+            nav.style.background = 'transparent';
+            nav.style.boxShadow = 'none';
+        }
+    }
+    window.addEventListener('scroll', onScroll);
+    onScroll();
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
